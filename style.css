@@ -1,6 +1,7 @@
 :root {
     --brown: #B68E7F;
     --brown2: #785548;
+    --brown25: #5f4339;
     --brown3: #5A3C31;
     
     --blue: #C4DFE3;
@@ -29,7 +30,44 @@ body {
     padding: 25px;
 }
 .menu_bar a {
+    --tilt: 2deg;
     background-color: var(--brown3);
     border-radius: 16px;
     padding: 10px 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    display: inline-block;
 }
+.menu_bar a:hover {
+    background-color: var(--brown2);
+    transform: translateY(-3px) rotate(var(--tilt));
+}
+.menu_bar img:hover {
+    background-color: transparent;
+}
+
+.header {
+    position: relative;
+    background-color: var(--brown25);
+}
+.wave {
+    position: absolute;
+    top: calc(100% - 1px);         
+    left: 0;
+    width: 100%;
+    height: clamp(12px, 1.5vw, 24px);
+    fill: var(--brown25);
+}
+
+.main_page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 15px;
+}
+
+h1 {
+    color: var(--blue3);
+    font-size: 30px;
+}
+
+/* Ripped from Cocoa site */
