@@ -1,33 +1,35 @@
-nav {
-    background-color: white;
-    padding: 5px;
-    text-align: center;
-    line-height: 0.8;
+:root {
+    --brown: #B68E7F;
+    --brown2: #785548;
+    --brown3: #5A3C31;
+    
+    --blue: #C4DFE3;
+    --blue2: #A3B9BD;
+    --blue3: #849699;
+    
+    --pink: #F0A4BA;
+    --pink2: #CE8DA0;
+    --pink3: #BA7F90;
+    
+    --yellow: #FCF2BE;
+    --yellow2: #E1D592;
+    --yellow3: #C4B669;
 }
 
-ul {
-    display: block;
-    padding: 10px;
-    margin-top: 5px;
-    margin-bottom: 10px;
+body {
+    background-color: var(--brown2);
+    color: white
 }
 
-.bar {
-    background: white;
-}
-
-.box {
-    background: rgb(7, 7, 112);
-    color: white;
-
+.menu_bar {
+    position: relative;
     display: flex;
-    justify-content: center;
-    flex-direction: column;
-    align-items: center
-
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px;
 }
-
-.image {
+.menu_bar a {
+    background-color: var(--brown3);
     border-radius: 16px;
-    border: 3px solid white;     
+    padding: 10px 20px;
 }
