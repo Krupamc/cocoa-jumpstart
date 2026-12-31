@@ -115,12 +115,38 @@ details {
 }
 li {
     size: 20px;
+    margin: 10px;
 }
 img {
     border-radius: 16px;
     border: 3px solid var(--blue);
     margin: 5px auto;
     display: box;
+}
+/* Code */
+code {
+    color: var(--blue3);
+    background-color: var(--brown25);
+    border-radius: 8px;
+    padding: 4px 6px;
+    margin: 5px;
+}
+pre {
+    background-color: var(--brown25);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 16px 0;
+    overflow-x: auto;
+    text-align: left;
+    width: fit-content;
+    max-width: 100%;
+}
+pre code {
+    background: none;
+    padding: 0;
+    margin: 0;
+    display: block;
+    color: var(--blue)
 }
 
 h1 {
@@ -131,6 +157,8 @@ h2 {
     text-align: center;
     color: var(--blue);
     font-size: 25px;
+    margin: 10px;
+    padding-top: 10px;
 }
 h3 {
     text-indent: 2em;
