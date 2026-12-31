@@ -15,6 +15,7 @@
     --yellow: #FCF2BE;
     --yellow2: #E1D592;
     --yellow3: #C4B669;
+    --creme: #FFFDD0;
 }
 
 body {
@@ -44,13 +45,16 @@ body {
     transform: translateY(-3px) rotate(var(--tilt));
 }
 
-.menu_bar img {
-    background-color: var(--blue3);
+.menu_bar img { 
+    background-color: var(--brown3); 
     border-radius: 16px;
-    transition: background-color 0.5s ease, transform 0.7s ease;
+    transition: background-color 0.7s ease, transform 0.7s ease;
+    transform: rotate(-2deg)
 }
-.menu_bar img:hover {
-    background-color: var(--blue);
+.menu_bar img:hover { background-color: var(--pink); }
+
+.menu_bar a, .main_page a {
+    transition: background-color 0.5s ease, color 0.5s ease, transform 0.7s ease;
 }
 
 .header {
@@ -62,7 +66,7 @@ body {
     top: calc(100% - 1px);         
     left: 0;
     width: 100%;
-    height: clamp(12px, 1.5vw, 24px);
+    height: clamp(22px, 2.75vw, 44px);
     fill: white;
 }
 .bwave {
@@ -70,8 +74,8 @@ body {
     bottom: calc(100% - 1px);         
     left: 0;
     width: 100%;
-    height: clamp(12px, 1.5vw, 24px);
-    fill: var(--brown25);
+    height: clamp(22px, 2.75vw, 44px);
+    fill: var(--brown);
 }
 
 .main_page {
@@ -93,17 +97,21 @@ body {
     transition: background-color 0.5s ease, transform 0.7s ease;
     display: inline-block;
 }
+.menu_bar a:hover,
 .main_page a:hover {
     background-color: var(--pink);
+    color: var(--brown3);
     transform: translateY(-3px) rotate(var(--tilt));
-}
+}   
+
 .menu_bar a.menu_active {
-    background-color: var(--pink);
+    background-color: var(--yellow);
+    color: var(--brown3);
     transform: translateY(-5px);
 }
 
 h1 {
-    color: var(--blue);
+    color: var(--yellow);
     font-size: 35px;
 }
 h2 {
@@ -113,7 +121,7 @@ h2 {
 }
 h3 {
     text-indent: 2em;
-    color: #c0c0c0;
+    color: var(--blue2);
     font-size: 22px;
     text-align: center;
 }
@@ -145,10 +153,10 @@ p {
 
 .site_footer_link {
     display: inline-flex;
-    background-color: var(--blue);
+    background-color: var(--blue2);
     align-items: center;
     gap: 8px;
-    color: white;
+    color: var(--brown3);
     text-decoration: none;
     font-weight: 600;
     padding: 6px 10px;
@@ -157,7 +165,7 @@ p {
 }
 
 .site_footer_link:hover {
-    background-color: var(--blue2);
+    background-color: var(--pink);
     transform: translateY(-1px);
 }
 
