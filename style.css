@@ -40,11 +40,17 @@ body {
     display: inline-block;
 }
 .menu_bar a:hover {
-    background-color: var(--brown2);
+    background-color: var(--pink);
     transform: translateY(-3px) rotate(var(--tilt));
 }
+
+.menu_bar img {
+    background-color: var(--blue3);
+    border-radius: 16px;
+    transition: background-color 0.5s ease, transform 0.7s ease;
+}
 .menu_bar img:hover {
-    background-color: transparent;
+    background-color: var(--blue);
 }
 
 .header {
@@ -57,7 +63,7 @@ body {
     left: 0;
     width: 100%;
     height: clamp(12px, 1.5vw, 24px);
-    fill: var(--brown25);
+    fill: white;
 }
 .bwave {
     position: absolute;
@@ -79,7 +85,7 @@ body {
 }
 
 .main_page a {
-    --tilt: 2deg;
+    --tilt: 0deg;
     background-color: var(--brown3);
     border-radius: 16px;
     margin: 5px;
@@ -88,28 +94,28 @@ body {
     display: inline-block;
 }
 .main_page a:hover {
-    background-color: var(--brown);
+    background-color: var(--pink);
     transform: translateY(-3px) rotate(var(--tilt));
 }
 .menu_bar a.menu_active {
-    background-color: var(--brown);
+    background-color: var(--pink);
     transform: translateY(-5px);
 }
 
 h1 {
-    color: var(--blue3);
+    color: var(--blue);
     font-size: 35px;
 }
 h2 {
     text-align: center;
-    color: var(--blue2);
+    color: var(--blue);
     font-size: 25px;
 }
 h3 {
     text-indent: 2em;
-    color: #bbbbbb;
+    color: #c0c0c0;
     font-size: 22px;
-
+    text-align: center;
 }
 p {
     text-align: center;
@@ -139,7 +145,7 @@ p {
 
 .site_footer_link {
     display: inline-flex;
-    background-color: var(--blue3);
+    background-color: var(--blue);
     align-items: center;
     gap: 8px;
     color: white;
