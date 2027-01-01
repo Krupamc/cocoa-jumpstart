@@ -175,13 +175,27 @@ h3 {
 p {
     text-align: center;
     font-size: 20px;
-    transition: text-decoration 0.3s ease, transform 0.7s ease
-}
-p:hover {
-    text-decoration: underline;
-    transform: translateY(1px);
-    /* Horizontal gradient */
     
+}
+.shimmy {
+    text-decoration-color: var(--pink);
+    transform: translateY(1px);
+
+    /* Horizontal gradient */
+    background: linear-gradient(90deg, var(--pink), var(--blue), var(--yellow), var(--pink));
+    background-size: 200% auto;
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: moveGradient 3s linear infinite;
+}
+@keyframes moveGradient {
+    0% {
+        background-position: 0% center;
+    }
+    100% {
+        background-position:-200% center
+    }
 }
 
 /* Footer */
