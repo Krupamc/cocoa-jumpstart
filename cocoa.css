@@ -1,3 +1,7 @@
+/*-- RIPPED from the orginal Cocoa Website. Used as reference. */
+/* https://github.com/hackclub/cocoa */
+/* Used nothing from here ngl */
+
 /*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
 @layer properties {
   @supports (((-webkit-hyphens: none)) and (not (margin-trim: inline))) or
