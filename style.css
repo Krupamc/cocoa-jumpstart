@@ -112,11 +112,16 @@ body {
 
 details {
     margin: 10px;
+    transition: transform 0.7s ease
+}
+details:hover {
+    transform: translateY(-5px)
 }
 li {
     size: 20px;
     margin: 10px;
 }
+
 img {
     border-radius: 16px;
     border: 3px solid var(--blue);
@@ -152,6 +157,7 @@ pre code {
 h1 {
     color: var(--yellow);
     font-size: 35px;
+    padding-top: 20px;
 }
 h2 {
     text-align: center;
@@ -162,13 +168,20 @@ h2 {
 }
 h3 {
     text-indent: 2em;
-    color: var(--blue2);
+    color: var(--yellow);
     font-size: 22px;
     text-align: center;
 }
 p {
     text-align: center;
     font-size: 20px;
+    transition: text-decoration 0.3s ease, transform 0.7s ease
+}
+p:hover {
+    text-decoration: underline;
+    transform: translateY(1px);
+    /* Horizontal gradient */
+    
 }
 
 /* Footer */
@@ -183,7 +196,6 @@ p {
     justify-content: center;
     gap: 10px;
     text-align: center;
-    color: var(--text-color);
     font-size: 14px;
 }
 
@@ -194,7 +206,7 @@ p {
 
 .site_footer_link {
     display: inline-flex;
-    background-color: var(--blue2);
+    background-color: var(--blue);
     align-items: center;
     gap: 8px;
     color: var(--brown3);
@@ -202,7 +214,7 @@ p {
     font-weight: 600;
     padding: 6px 10px;
     border-radius: 12px;
-    transition: background-color 0.5s ease, color 0.5s ease, transform 0.7s ease;
+    transition: background-color 0.7s ease, color 0.5s ease, transform 0.7s ease;
 }
 
 .site_footer_link:hover {
@@ -214,6 +226,7 @@ p {
     width: 24px;
     height: 24px;
     object-fit: contain;
+    background-color: none;
 }
 
 /* Containers */
