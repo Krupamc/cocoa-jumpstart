@@ -83,7 +83,7 @@ body {
 
 /* Page and Containers */
 .main_page {
-    width: min(1100px, 92%);
+    width: min(1200px, 92%);
     margin: 0 auto;
     flex-direction: column;
     justify-content: center;
@@ -118,7 +118,7 @@ body {
 
 /* Containers */
 .main_container {
-    width: min(1100px, 92%);   
+    width: min(1200px, 92%);   
 }
 
 /* Code */
