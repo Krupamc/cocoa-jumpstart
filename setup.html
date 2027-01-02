@@ -73,8 +73,9 @@
                 <span>Codespaces is a cloud-based virtual coding environment. It runs a full Visual Studio Code in your browser without installing anything.</span>
             </details>
 
-            <ol class="list-decimal marker:text-(--yellow) text-left">
+            <ol class="list-decimal marker:text-(--yellow)">
                 <li>Create an Github Account (Not on school account!)</li>
+                <a href="https://github.com/signup" target="_blank" rel="noopener noreferrer">Create an account</a>
                 <li>Create a new repository and name it how you wish.</li>
                 <details class="group rounded-lg p-4 bg-(--brown25) open:shadow-sm">
                     <summary class="flex items-center justify-between font-medium cursor-pointer list-none [&::-webkit-details-marker]:hidden">
@@ -90,7 +91,7 @@
                 
                 <li>Make a Codespace. May have to setup Github Copilot first (in same widget where Codespaces would be)</li>
                 <img src="/imgs/setup/codespace_create4.png">
-                <img src="/imgs/setup/codespace_create5.png"> 
+                <img src="/imgs/setup/codespace_create5.png">
             </ol>
             <a href="#live">Next step!</a>
 
@@ -107,15 +108,48 @@
             <p>This tutorial will showcase the Windows version of VS. They are almost identical except for the shortcuts (according to google). I also have a video version of this tutorial at the bottom of this section.</p>
             
             
-            <ol class="list-decimal marker:text(-yellow) text-left">
+            <ol class="list-decimal marker:text-(--yellow) text-left">
+                
                 <li>Download VS Code.</li>
                 <a href="https://code.visualstudio.com/download" target="_blank" rel="noopener noreferrer">Download on their site</a>
                 <img src="/imgs/setup/vs_1.jpg" class="w-164">
-                <li>Open the installer and continue clicking the next botton honestly, configure this how you want. </li>
+                <li>Open the installer and continue clicking the next botton honestly, configure this how you want.</li>
+                <img src="/imgs/setup/vs_2.jpg" class="w=55">
+                <li>Sign in to Github</li>
+                <img src="/imgs/setup/vs_3.jpg" class="w-100">
+                <li>Open the link to download Git in the Source Control tab (line with another branching off)</li>
+                <a href="https://git-scm.com/install/windows" target="_blank" rel="noopener noreferrer">Download Git</a>
+                <img src="/imgs/setup/vs_4.jpg" class="w-164">
+                <img src="/imgs/setup/vs_5.jpg" class="w-164">
+                <li>Open the installer and install git.</li>
+                <img src="/imgs/setup/vs_6.jpg" class="w-100">
+                <li>Lets check that git insalled correctly. Open search and type in <code>CMD</code>. Or if on mac, search for terminal. Type in <code>git</code> and enter. It will print if the install is successful.</li>
+                <img src="/imgs/setup/vs_7.jpg" class="w-164">
+                <li>Set your git username and email (Github email and username). In the terminal type, <code>git config --global user.name "Github Username"</code> and enter. Do the same for <code>git config --global user.email "Github email". Replace the info in the quotes.</code></li>
+                <img src="/imgs/setup/vs_8.jpg">
+                <li>Open a folder for your code. Use the open folder button in the welcome screen or under <code>File > Open Folder</code> make a folder for your project (I reccomend Documents) and open it.</li>
+                <img src="/imgs/setup/vs_9.jpg" class="w-100">
+                <img src="/imgs/setup/vs_10.jpg" class="w-164">
+                <li>Find the <code>Restricted Mode</code> popup and hit <code>Manage</code> and "Trust" the folder</li>
+                <img src="/imgs/setup/vs_11.jpg">
+                <img src="/imgs/setup/vs_12.jpg" class="w-164">
+                <li>In the <code>Explorer</code> (two pages stacked), right click and hit <code>New File</code> and name it <code>index.html</code>.</li>
+                <img src="/imgs/setup/vs_17.jpg" class="w-164">
+                <li>Type in what is in the image in the file. This is used for testing purposes, even though it spoils the next section ;-;</li>
+                <img src="/imgs/setup/vs_16.5.jpg" class="w-164">
+                <li>Right click the file in the Explorer and hit <code>Open in integrated Browser</code>.</li>
+                <img src="/imgs/setup/vs_18.jpg">
+                <li>Go to the git tab (two branches under search) and hit <code>Initalize</code></li>
+                <img src="/imgs/setup/vs_13.jpg">
+                <li>Sign in to Github</li>
+                <img src="/imgs/setup/vs_14.jpg" class="w-164">
+                <li>Name the repo whatever you like, note that it will be part of your url, I reccomend keeping it short (AND NO SPACES) such as <code>cocoa_website</code>.</li>
+                <img src="/imgs/setup/vs_15.jpg">
+
             </ol>
 
-            <h3>A video version of this section of the tutorial</h3>
-            <div class="max-w-3xl mx-auto block">
+            <h3 style="padding-top: 25px">A video version of this section of the tutorial</h3>
+            <div class="max-w-3xl mx-auto block" style="padding-bottom: 25px;">
                 <video class="aspect-video shadow-lg w-full" src="media/vs.mp4" type="video/mp4" autoplay muted controls loop>
                     Your browser does not support this :[
                     <a href="media/vs.mp4">Download the video</a> instead.
