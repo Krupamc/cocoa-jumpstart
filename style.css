@@ -25,6 +25,7 @@ body {
 
 }
 
+/* Menu bar */
 .menu_bar {
     position: relative;
     display: flex;
@@ -61,6 +62,8 @@ body {
     position: relative;
     background-color: var(--brown25);
 }
+
+/* Wave */
 .wave {
     position: absolute;
     top: calc(100% - 1px);         
@@ -78,6 +81,7 @@ body {
     fill: var(--brown);
 }
 
+/* Page and Containers */
 .main_page {
     width: min(1100px, 92%);
     margin: 0 auto;
@@ -110,24 +114,11 @@ body {
     transform: translateY(-5px);
 }
 
-details {
-    margin: 10px;
-    transition: transform 0.7s ease
-}
-details:hover {
-    transform: translateY(-5px)
-}
-li {
-    size: 20px;
-    margin: 10px;
+/* Containers */
+.main_container {
+    width: min(1100px, 92%);   
 }
 
-img {
-    border-radius: 16px;
-    border: 3px solid var(--blue);
-    margin: 5px auto;
-    display: box;
-}
 /* Code */
 code {
     color: var(--blue3);
@@ -153,6 +144,37 @@ pre code {
     display: block;
     color: var(--blue)
 }
+
+/* Basic elements */
+
+details {
+    margin: 10px;
+    transition: transform 0.7s ease
+}
+details:hover {
+    transform: translateY(-5px)
+}
+li {
+    size: 20px;
+    margin: 10px;
+}
+
+img {
+    border-radius: 16px;
+    border: 5px solid var(--blue);
+    margin: 8px auto;
+    display: box;
+}
+
+video {
+    margin: 5px;
+    display: flex;
+    border: 5px solid var(--blue);
+    border-radius: 16px;
+    object-fit: cover
+}
+
+/* Text and Headers */
 
 h1 {
     color: var(--yellow);
@@ -292,11 +314,6 @@ p {
     height: 24px;
     object-fit: contain;
     background-color: none;
-}
-
-/* Containers */
-.main_container {
-    width: min(1100px, 92%);   
 }
 
 /* Page transitions */
